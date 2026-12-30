@@ -6,8 +6,9 @@ require (
 	cel.dev/cel-go v0.33.5
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.1
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.1
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.1
-	github.com/aws/smithy-go v1.31.2
+	github.com/aws/smithy-go v1.32.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
@@ -18,7 +19,6 @@ require (
 	cel.dev/expr v0.25.1 // indirect
 	github.com/antlr4-go/antlr/v4 v4.13.1 // indirect
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.0 // indirect
-	github.com/aws/aws-sdk-go-v2/credentials v1.22.1 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.15 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.18 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18 // indirect
